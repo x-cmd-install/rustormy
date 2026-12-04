@@ -46,12 +46,12 @@ x install rustormy
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 0 | 5 | 0 | 0 | 0 | 6 |
-| last60d | 2026-10-04 | 1 | 8 | 0 | 0 | 1 | 16 |
-| 90d | 2026-09-04 | 1 | 14 | 0 | 0 | 1 | 22 |
-| last180d | 2026-06-06 | 3 | 27 | 0 | 1 | 1 | 38 |
-| 360d | 2025-12-08 | 7 | 46 | 0 | 3 | 2 | 97 |
-| last720d | 2024-12-13 | 23 | 52 | 0 | 5 | 2 | 212 |
+| 30d | 2026-11-04 | 0 | 5 | 0 | 0 | 0 | 6 |
+| last60d | 2026-10-05 | 1 | 8 | 0 | 0 | 1 | 16 |
+| 90d | 2026-09-05 | 1 | 14 | 0 | 0 | 1 | 22 |
+| last180d | 2026-06-07 | 3 | 27 | 0 | 1 | 1 | 38 |
+| 360d | 2025-12-09 | 7 | 46 | 0 | 3 | 2 | 97 |
+| last720d | 2024-12-14 | 23 | 52 | 0 | 5 | 2 | 212 |
 
 ## Release 资产
 
@@ -60,6 +60,14 @@ x install rustormy
 | [rustormy-v0.5.3-Linux.tar.gz](https://github.com/Tairesh/rustormy/releases/download/v0.5.3/rustormy-v0.5.3-Linux.tar.gz) | 3.6 MiB | `native/unknown` |
 | [rustormy-v0.5.3-macOS.tar.gz](https://github.com/Tairesh/rustormy/releases/download/v0.5.3/rustormy-v0.5.3-macOS.tar.gz) | 3.4 MiB | `native/darwin/x64` |
 | [rustormy-v0.5.3-Windows.zip](https://github.com/Tairesh/rustormy/releases/download/v0.5.3/rustormy-v0.5.3-Windows.zip) | 2.8 MiB | `native/win/x64` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/rustormy) 上共有 **4** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**2** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Nix unstable | `0.5.3` | ✅ latest |
 
 ## 改进这些数据
 
@@ -70,4 +78,4 @@ rustormy 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261203.yml` · 2026-12-03T00:08:23Z._
+_数据快照: `data/card/261204.yml` · 2026-12-04T01:28:20Z._

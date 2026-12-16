@@ -46,12 +46,12 @@ Total: **10,641** lines of code across **42** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 5 | 3 | 0 | 0 | 5 |
-| last60d | 2026-10-16 | 1 | 6 | 3 | 0 | 1 | 13 |
-| 90d | 2026-09-16 | 1 | 11 | 3 | 0 | 1 | 18 |
-| last180d | 2026-06-18 | 2 | 27 | 3 | 0 | 1 | 34 |
-| 360d | 2025-12-20 | 7 | 46 | 3 | 3 | 2 | 97 |
-| last720d | 2024-12-25 | 23 | 52 | 3 | 5 | 2 | 212 |
+| 30d | 2026-11-16 | 0 | 5 | 3 | 0 | 0 | 5 |
+| last60d | 2026-10-17 | 1 | 6 | 3 | 0 | 1 | 13 |
+| 90d | 2026-09-17 | 1 | 11 | 3 | 0 | 1 | 18 |
+| last180d | 2026-06-19 | 2 | 27 | 3 | 0 | 1 | 34 |
+| 360d | 2025-12-21 | 7 | 46 | 3 | 3 | 2 | 97 |
+| last720d | 2024-12-26 | 23 | 52 | 3 | 5 | 2 | 212 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for rustormy lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:24:57Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T16:10:28Z._

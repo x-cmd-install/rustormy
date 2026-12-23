@@ -14,14 +14,14 @@ x install rustormy
 
 ## Code insight
 
-Total: **10,641** lines of code across **42** files in the top 5 languages.
+Total: **13,248** lines of code across **54** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 7,454 | 107 | 728 | 34 |
-| Json | 3,161 | 0 | 0 | 5 |
-| Toml | 26 | 0 | 2 | 1 |
-| Markdown | 0 | 465 | 213 | 2 |
+| Rust | 9,841 | 140 | 907 | 39 |
+| Json | 3,382 | 0 | 0 | 12 |
+| Toml | 25 | 0 | 2 | 1 |
+| Markdown | 0 | 541 | 226 | 2 |
 
 ## Source
 
@@ -30,36 +30,35 @@ Total: **10,641** lines of code across **42** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.5.3` (2026-10-25)
-- **Last commit**: 2026-12-17
-- **Assets in release**: 3
+- **Latest**: `v0.6.0` (2026-12-23)
+- **Last commit**: 2026-12-23
+- **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 94 · **Forks**: 4 · **Open issues**: 7 · **Contributors**: 5
+- **Stars**: 94 · **Forks**: 5 · **Open issues**: 8 · **Contributors**: 7
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 55 · **Open PRs**: 0 · **Closed issues**: 5 · **Open issues**: 2 · **Commits**: 218
+- **Releases**: 25 · **Merged PRs**: 56 · **Open PRs**: 0 · **Closed issues**: 8 · **Open issues**: 0 · **Commits**: 242
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 7 | 0 | 0 | 0 | 5 |
-| last60d | 2026-10-23 | 1 | 8 | 0 | 0 | 1 | 9 |
-| 90d | 2026-09-23 | 1 | 13 | 0 | 0 | 1 | 21 |
-| last180d | 2026-06-25 | 1 | 29 | 0 | 0 | 1 | 37 |
-| 360d | 2025-12-27 | 7 | 49 | 0 | 3 | 2 | 100 |
-| last720d | 2025-01-01 | 23 | 55 | 0 | 5 | 2 | 218 |
+| 30d | 2026-11-23 | 2 | 7 | 0 | 1 | 0 | 27 |
+| last60d | 2026-10-24 | 3 | 9 | 0 | 2 | 0 | 31 |
+| 90d | 2026-09-24 | 3 | 14 | 0 | 2 | 0 | 43 |
+| last180d | 2026-06-26 | 3 | 30 | 0 | 2 | 0 | 59 |
+| 360d | 2025-12-28 | 9 | 50 | 0 | 6 | 0 | 122 |
+| last720d | 2025-01-02 | 25 | 56 | 0 | 8 | 0 | 242 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [rustormy-v0.5.3-Linux.tar.gz](https://github.com/Tairesh/rustormy/releases/download/v0.5.3/rustormy-v0.5.3-Linux.tar.gz) | 3.6 MiB | `native/unknown` |
-| [rustormy-v0.5.3-macOS.tar.gz](https://github.com/Tairesh/rustormy/releases/download/v0.5.3/rustormy-v0.5.3-macOS.tar.gz) | 3.4 MiB | `native/darwin/x64` |
-| [rustormy-v0.5.3-Windows.zip](https://github.com/Tairesh/rustormy/releases/download/v0.5.3/rustormy-v0.5.3-Windows.zip) | 2.8 MiB | `native/win/x64` |
+| [rustormy-v0.6.0-Linux.tar.gz](https://github.com/Tairesh/rustormy/releases/download/v0.6.0/rustormy-v0.6.0-Linux.tar.gz) | 3.6 MiB | `native/unknown` |
+| [rustormy-v0.6.0-Windows.zip](https://github.com/Tairesh/rustormy/releases/download/v0.6.0/rustormy-v0.6.0-Windows.zip) | 2.8 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -70,4 +69,4 @@ Install metadata for rustormy lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:33:11Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:32:56Z._

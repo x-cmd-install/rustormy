@@ -45,3 +45,15 @@
     - ethan@ethancedwards.com
   licenses:
     - MIT
+- repo: vaur
+  srcname: rustormy-bin
+  binname: rustormy-bin
+  visiblename: rustormy-bin
+  version: 0.5.1
+  origversion: 0.5.1-1
+  status: outdated
+  summary: Minimal and neofetch-like weather CLI (precompiled binary)
+  maintainers:
+    - trip@aur
+  licenses:
+    - MIT

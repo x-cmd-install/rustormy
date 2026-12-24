@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 3810350,
       "digest": "sha256:bb8a78b0c7a9ad709daffc9fc283aa95b6042807ac92412bbea72284f4b18c42",
-      "download_count": 1,
+      "download_count": 6,
       "created_at": "2026-12-23T05:03:12Z",
       "updated_at": "2026-12-23T05:03:13Z",
       "browser_download_url": "https://github.com/Tairesh/rustormy/releases/download/v0.6.0/rustormy-v0.6.0-Linux.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 2924040,
       "digest": "sha256:40422a2ac6efb069eba02838c93bbeacc73057489a61f06632a1e99b72d90193",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-23T05:08:34Z",
       "updated_at": "2026-12-23T05:08:35Z",
       "browser_download_url": "https://github.com/Tairesh/rustormy/releases/download/v0.6.0/rustormy-v0.6.0-Windows.zip"

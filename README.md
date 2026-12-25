@@ -14,14 +14,14 @@ x install rustormy
 
 ## Code insight
 
-Total: **13,248** lines of code across **54** files in the top 5 languages.
+Total: **13,823** lines of code across **65** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 9,841 | 140 | 907 | 39 |
-| Json | 3,382 | 0 | 0 | 12 |
+| Rust | 10,169 | 140 | 934 | 40 |
+| Json | 3,629 | 0 | 0 | 22 |
 | Toml | 25 | 0 | 2 | 1 |
-| Markdown | 0 | 541 | 226 | 2 |
+| Markdown | 0 | 550 | 229 | 2 |
 
 ## Source
 
@@ -31,7 +31,7 @@ Total: **13,248** lines of code across **54** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.6.0` (2026-12-23)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-24
 - **Assets in release**: 2
 
 ## Popularity
@@ -40,18 +40,18 @@ Total: **13,248** lines of code across **54** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 56 · **Open PRs**: 0 · **Closed issues**: 8 · **Open issues**: 0 · **Commits**: 242
+- **Releases**: 25 · **Merged PRs**: 56 · **Open PRs**: 0 · **Closed issues**: 8 · **Open issues**: 0 · **Commits**: 246
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 2 | 6 | 0 | 1 | 0 | 27 |
-| last60d | 2026-10-25 | 3 | 9 | 0 | 1 | 0 | 31 |
-| 90d | 2026-09-25 | 3 | 14 | 0 | 2 | 0 | 43 |
-| last180d | 2026-06-27 | 3 | 30 | 0 | 2 | 0 | 59 |
-| 360d | 2025-12-29 | 9 | 50 | 0 | 6 | 0 | 122 |
-| last720d | 2025-01-03 | 25 | 56 | 0 | 8 | 0 | 242 |
+| 30d | 2026-11-25 | 2 | 6 | 0 | 1 | 0 | 31 |
+| last60d | 2026-10-26 | 2 | 9 | 0 | 1 | 0 | 35 |
+| 90d | 2026-09-26 | 3 | 14 | 0 | 2 | 0 | 47 |
+| last180d | 2026-06-28 | 3 | 30 | 0 | 2 | 0 | 63 |
+| 360d | 2025-12-30 | 9 | 50 | 0 | 6 | 0 | 126 |
+| last720d | 2025-01-04 | 25 | 56 | 0 | 8 | 0 | 246 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for rustormy lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:41:22Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:54:52Z._

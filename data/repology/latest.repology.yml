@@ -1,3 +1,15 @@
+- repo: nix_stable_26_11
+  srcname: rustormy
+  visiblename: rustormy
+  version: 0.5.3
+  origversion: null
+  status: newest
+  summary: Minimal neofetch-like weather CLI
+  maintainers:
+    - 501jag3@gmail.com
+    - ethan@ethancedwards.com
+  licenses:
+    - MIT
 - repo: aur
   srcname: rustormy-bin
   binname: rustormy-bin
@@ -19,18 +31,6 @@
   summary: Minimal neofetch-like weather CLI
   maintainers:
     - 501jag3@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_26_11
-  srcname: rustormy
-  visiblename: rustormy
-  version: 0.5.3
-  origversion: null
-  status: newest
-  summary: Minimal neofetch-like weather CLI
-  maintainers:
-    - 501jag3@gmail.com
-    - ethan@ethancedwards.com
   licenses:
     - MIT
 - repo: nix_unstable

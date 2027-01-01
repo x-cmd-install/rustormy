@@ -31,7 +31,7 @@ Total: **13,933** lines of code across **65** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.6.0` (2026-12-23)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-31
 - **Assets in release**: 2
 
 ## Popularity
@@ -40,18 +40,18 @@ Total: **13,933** lines of code across **65** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 57 · **Open PRs**: 0 · **Closed issues**: 8 · **Open issues**: 0 · **Commits**: 249
+- **Releases**: 25 · **Merged PRs**: 58 · **Open PRs**: 0 · **Closed issues**: 8 · **Open issues**: 0 · **Commits**: 251
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 2 | 5 | 0 | 1 | 0 | 31 |
-| last60d | 2026-11-01 | 2 | 10 | 0 | 1 | 0 | 37 |
-| 90d | 2026-10-02 | 3 | 13 | 0 | 2 | 0 | 47 |
-| last180d | 2026-07-04 | 3 | 31 | 0 | 2 | 0 | 65 |
-| 360d | 2026-01-05 | 9 | 50 | 0 | 6 | 0 | 127 |
-| last720d | 2025-01-10 | 25 | 57 | 0 | 8 | 0 | 249 |
+| 30d | 2026-12-02 | 2 | 6 | 0 | 1 | 0 | 32 |
+| last60d | 2026-11-02 | 2 | 11 | 0 | 1 | 0 | 38 |
+| 90d | 2026-10-03 | 3 | 14 | 0 | 2 | 0 | 48 |
+| last180d | 2026-07-05 | 3 | 32 | 0 | 2 | 0 | 66 |
+| 360d | 2026-01-06 | 9 | 51 | 0 | 6 | 0 | 128 |
+| last720d | 2025-01-11 | 25 | 58 | 0 | 8 | 0 | 251 |
 
 ## Release assets
 
@@ -69,4 +69,4 @@ Install metadata for rustormy lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:16:25Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:39:57Z._

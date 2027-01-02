@@ -46,12 +46,12 @@ Total: **13,933** lines of code across **65** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 2 | 6 | 0 | 1 | 0 | 32 |
-| last60d | 2026-11-02 | 2 | 11 | 0 | 1 | 0 | 38 |
-| 90d | 2026-10-03 | 3 | 14 | 0 | 2 | 0 | 48 |
-| last180d | 2026-07-05 | 3 | 32 | 0 | 2 | 0 | 66 |
-| 360d | 2026-01-06 | 9 | 51 | 0 | 6 | 0 | 128 |
-| last720d | 2025-01-11 | 25 | 58 | 0 | 8 | 0 | 251 |
+| 30d | 2026-12-03 | 2 | 6 | 0 | 1 | 0 | 32 |
+| last60d | 2026-11-03 | 2 | 11 | 0 | 1 | 0 | 38 |
+| 90d | 2026-10-04 | 3 | 14 | 0 | 2 | 0 | 48 |
+| last180d | 2026-07-06 | 3 | 32 | 0 | 2 | 0 | 66 |
+| 360d | 2026-01-07 | 9 | 51 | 0 | 6 | 0 | 128 |
+| last720d | 2025-01-12 | 25 | 58 | 0 | 8 | 0 | 251 |
 
 ## Release assets
 
@@ -59,6 +59,14 @@ Total: **13,933** lines of code across **65** files in the top 5 languages.
 |-------|-----:|--------|
 | [rustormy-v0.6.0-Linux.tar.gz](https://github.com/Tairesh/rustormy/releases/download/v0.6.0/rustormy-v0.6.0-Linux.tar.gz) | 3.6 MiB | `native/unknown` |
 | [rustormy-v0.6.0-Windows.zip](https://github.com/Tairesh/rustormy/releases/download/v0.6.0/rustormy-v0.6.0-Windows.zip) | 2.8 MiB | `native/win/x64` |
+
+## Distribution status
+
+Reported by **5** distros on [repology.org](https://repology.org/project/rustormy). **2** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `0.5.3` | ✅ latest |
 
 ## Improve this data
 
@@ -69,4 +77,4 @@ Install metadata for rustormy lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:39:57Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:31:35Z._
